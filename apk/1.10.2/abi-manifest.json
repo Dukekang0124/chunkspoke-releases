@@ -1,0 +1,34 @@
+{
+  "versionName": "1.10.2",
+  "baseVersionCode": 2102,
+  "note": "应用内更新清单以 arm64 包为主；v7a/x86_64 为同版本生产包，versionCode 依 Flutter split-per-abi 规则分别 +1000/+2000/+4000，供对应 ABI 侧载或后续分发使用。",
+  "packages": [
+    {
+      "abi": "arm64-v8a",
+      "versionCode": 4102,
+      "file": "chunkspoke-latest.apk",
+      "size": 60605443,
+      "sha256": "16221495fac8d2d63fd6f59c822fb5b16961ca8958a983e603c0fa665e32e354",
+      "url": "https://dukekang0124.github.io/chunkspoke-releases/apk/1.10.2/chunkspoke-latest.apk",
+      "raw": "https://raw.githubusercontent.com/Dukekang0124/chunkspoke-releases/main/apk/1.10.2/chunkspoke-latest.apk"
+    },
+    {
+      "abi": "armeabi-v7a",
+      "versionCode": 3102,
+      "file": "chunkspoke-armeabi-v7a.apk",
+      "size": 48930373,
+      "sha256": "df20fe5f4baad971fca75ebd99244c9acbcd7711c2dd70cfee504b472a9e3cdd",
+      "url": "https://dukekang0124.github.io/chunkspoke-releases/apk/1.10.2/chunkspoke-armeabi-v7a.apk",
+      "raw": "https://raw.githubusercontent.com/Dukekang0124/chunkspoke-releases/main/apk/1.10.2/chunkspoke-armeabi-v7a.apk"
+    },
+    {
+      "abi": "x86_64",
+      "versionCode": 6102,
+      "file": "chunkspoke-x86_64.apk",
+      "size": 66697048,
+      "sha256": "81d68ed02bbb5d050f18d12a27777bae069682241f31683f6db47443844ad986",
+      "url": "https://dukekang0124.github.io/chunkspoke-releases/apk/1.10.2/chunkspoke-x86_64.apk",
+      "raw": "https://raw.githubusercontent.com/Dukekang0124/chunkspoke-releases/main/apk/1.10.2/chunkspoke-x86_64.apk"
+    }
+  ]
+}

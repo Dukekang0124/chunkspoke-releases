@@ -1,35 +1,35 @@
 {
-  "versionName": "1.10.0",
-  "versionCode": 4100,
-  "url": "https://dukekang0124.github.io/chunkspoke-releases/apk/1.10.0/chunkspoke-latest.apk",
+  "versionName": "1.10.2",
+  "versionCode": 4102,
+  "url": "https://dukekang0124.github.io/chunkspoke-releases/apk/1.10.2/chunkspoke-latest.apk",
   "urls": [
-    "https://dukekang0124.github.io/chunkspoke-releases/apk/1.10.0/chunkspoke-latest.apk",
-    "https://raw.githubusercontent.com/Dukekang0124/chunkspoke-releases/main/apk/1.10.0/chunkspoke-latest.apk"
+    "https://dukekang0124.github.io/chunkspoke-releases/apk/1.10.2/chunkspoke-latest.apk",
+    "https://raw.githubusercontent.com/Dukekang0124/chunkspoke-releases/main/apk/1.10.2/chunkspoke-latest.apk"
   ],
   "pageUrl": "https://dukekang0124.github.io/chunkspoke/",
-  "sha256": "ab016b461f40f70c3df9c63e2cf4b91905dc3aee2c02fd5dbc1f6b4a0353ac28",
-  "size": 60605455,
-  "notes": "v1.10.0：新增「词块联动」。存进「我的英语本」的英文句子自动抽出可学词块，连原句一起去重归档到词块库「我的词块」；累计收录句数到阈值（设置里可选 5/10/20 句或关闭，默认 10 句）后，磨耳朵首页自动出现词块播单：每个词块念两遍、再念一遍原句，只播放，不改学习进度与复习排期。不翻译、不猜词义；删掉句子对应词块一起消失。官方学习内容、判卷阈值与识别引擎零改动。",
+  "sha256": "16221495fac8d2d63fd6f59c822fb5b16961ca8958a983e603c0fa665e32e354",
+  "size": 60605443,
+  "notes": "v1.10.2：修复授权漏洞——导入别人的备份文件，学习记录照常合并，但不再把「老用户」身份带到本机；清掉没有兑现的「前 200 名」与「原价 ¥128」，购买页改为「限时价 · 永久买断」；结算页的「下一场景」在授权不足时默认关闭。只发解锁码的 PRO 档，体验码档位已移除（此前未实装）。官方学习内容、判卷阈值与识别引擎零改动。",
   "parts": [
     {
-      "url": "https://cdn.jsdelivr.net/gh/Dukekang0124/chunkspoke-releases@main/apk/1.10.0/parts/apk.part0",
+      "url": "https://cdn.jsdelivr.net/gh/Dukekang0124/chunkspoke-releases@main/apk/1.10.2/parts/apk.part0",
       "size": 15728640,
-      "sha256": "6ce07f0596c0748b439a54195a444c0b0543383506c51719bbc2abd02dea174c"
+      "sha256": "2c05607f858000a59fa0f694475cfa0f325197b369f3d912bd3c8474f75ea27b"
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/Dukekang0124/chunkspoke-releases@main/apk/1.10.0/parts/apk.part1",
+      "url": "https://cdn.jsdelivr.net/gh/Dukekang0124/chunkspoke-releases@main/apk/1.10.2/parts/apk.part1",
       "size": 15728640,
       "sha256": "cc39668313c89c9c08658c965f389ed765a9669a6d6167d69939a371d65cbc1f"
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/Dukekang0124/chunkspoke-releases@main/apk/1.10.0/parts/apk.part2",
+      "url": "https://cdn.jsdelivr.net/gh/Dukekang0124/chunkspoke-releases@main/apk/1.10.2/parts/apk.part2",
       "size": 15728640,
       "sha256": "176e99ce796325087ee04341e597641ad63cade53c4f39656f6749848946d241"
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/Dukekang0124/chunkspoke-releases@main/apk/1.10.0/parts/apk.part3",
-      "size": 13419535,
-      "sha256": "71b2de03154ef05a175cc6d7e0dcab267c523065b7f0708ecfae39ffe9e117f7"
+      "url": "https://cdn.jsdelivr.net/gh/Dukekang0124/chunkspoke-releases@main/apk/1.10.2/parts/apk.part3",
+      "size": 13419523,
+      "sha256": "2161f16103c72d04068aeb4dfb9546e5925e509c4e9aaa77c69472a2af79604b"
     }
   ],
   "model": {
