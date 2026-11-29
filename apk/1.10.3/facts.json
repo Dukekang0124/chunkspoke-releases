@@ -1,23 +1,23 @@
 {
   "packages": {
     "chunkspoke-latest.apk": {
-      "size": 60605467,
-      "sha256": "207e61b9a1bae1e5ea4c6027ad21147256904ebbde81e4fc6c995531f33930f4"
+      "size": 60605367,
+      "sha256": "8e91bdfdf40003ba1b06da0d81d5a6a70bc4ec329124b8f5c63864c61a4cf915"
     },
     "chunkspoke-armeabi-v7a.apk": {
-      "size": 48930397,
-      "sha256": "3c02b459544a7e101cce5d49e77aa0412430c4031c571059782ec32206b2f5f9"
+      "size": 48930297,
+      "sha256": "610d381c2193a9249a55888cb674b41aec97047ba9ff68801a1a68ec4545b062"
     },
     "chunkspoke-x86_64.apk": {
-      "size": 66697072,
-      "sha256": "71e6e65be2a19aaa3e47f45c36c0f45b152395770a4aee71c07fcf1527a78af1"
+      "size": 66696972,
+      "sha256": "98c795fa372e1dde984f75e767144db05b570a0fa93affb35050cc412bb93331"
     }
   },
   "parts": [
     {
       "file": "apk.part0",
       "size": 15728640,
-      "sha256": "03e5ea7acaf6f83606b52365d9404adb45c2b866cdc21dfbcebb67488444b905"
+      "sha256": "992783b6a79bd870b5c8b7f759d8e73c2a32e410e97f80731b04a2ba78e0f9ac"
     },
     {
       "file": "apk.part1",
@@ -31,8 +31,8 @@
     },
     {
       "file": "apk.part3",
-      "size": 13419547,
-      "sha256": "dc128e1574b2d8e8761fccf2c35a8db76d865f79e4dc3035e05e172107ac7f48"
+      "size": 13419447,
+      "sha256": "9e80f77c18041342e6ced660bb6b9214473bfc2f91da577c0f5fc022c35a85d4"
     }
   ]
 }
