@@ -1,0 +1,12 @@
+{
+  "versionName": "1.10.7-rc1",
+  "versionCode": 4107,
+  "url": "https://dukekang0124.github.io/chunkspoke-releases/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-arm64-v8a.apk",
+  "urls": [
+    "https://dukekang0124.github.io/chunkspoke-releases/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-arm64-v8a.apk",
+    "https://raw.githubusercontent.com/Dukekang0124/chunkspoke-releases/main/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-arm64-v8a.apk"
+  ],
+  "sha256": "754f610bb5d93c08b04593bc566c17d3a21fce302731e68bd5797f830f4bbf70",
+  "size": 60936226,
+  "notes": "内部测试版 1.10.7-rc1（非正式发布）：业务代码与 Task #208 最终 APK 一致，仅 versionName/versionCode 升级，用于真实 Android 设备验收。"
+}
