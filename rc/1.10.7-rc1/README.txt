@@ -23,13 +23,19 @@ ChunkSpoke 1.10.7-rc1（内部测试版 / Internal RC / 非正式发布）
 （即 <= 1.10.6）。若当前装的是 1.10.6 的 x86_64/32 位包请对应选择。
 不要卸载旧应用再安装，否则会丢失学习记录。
 
-下载地址（2026-12-30 实测可用：HTTP 200，下载后 SHA-256 与本目录 sha256.txt 一致）：
+下载地址（2026-12-30 实测可用，均 HTTP 200，下载后 SHA-256 与本目录 sha256.txt 一致）：
+  [线路 1 · GitHub Pages，与正式版下载同源域名]
+  https://dukekang0124.github.io/chunkspoke-releases/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-arm64-v8a.apk
+  https://dukekang0124.github.io/chunkspoke-releases/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-armeabi-v7a.apk
+  https://dukekang0124.github.io/chunkspoke-releases/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-x86_64.apk
+  https://dukekang0124.github.io/chunkspoke-releases/rc/1.10.7-rc1/sha256.txt
+  （Pages 在推送后约 10 分钟才生效；本目录 2026-12-30 首次检查时曾为 404，复检已 200。）
+  [线路 2 · raw.githubusercontent.com 备用]
   https://raw.githubusercontent.com/Dukekang0124/chunkspoke-releases/main/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-arm64-v8a.apk
   https://raw.githubusercontent.com/Dukekang0124/chunkspoke-releases/main/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-armeabi-v7a.apk
   https://raw.githubusercontent.com/Dukekang0124/chunkspoke-releases/main/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-x86_64.apk
   https://raw.githubusercontent.com/Dukekang0124/chunkspoke-releases/main/rc/1.10.7-rc1/sha256.txt
-（同文件也可用 github.com/Dukekang0124/chunkspoke-releases/raw/main/rc/1.10.7-rc1/... 访问；
-  GitHub Pages 路径 dukekang0124.github.io/chunkspoke-releases/rc/... 实测 404，未生效，勿用。）
+  （同文件也可用 github.com/Dukekang0124/chunkspoke-releases/raw/main/rc/1.10.7-rc1/... 访问）
 
 校验（本目录 sha256.txt）：
   c851aa7f1485db393aaaffedebb5208630b5fde9d15f9998e888ba9396349dc3  ChunkSpoke-1.10.7-rc1-armeabi-v7a.apk
