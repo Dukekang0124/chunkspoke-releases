@@ -1,12 +1,34 @@
 {
   "versionName": "1.10.7-rc1",
   "versionCode": 4107,
-  "url": "https://dukekang0124.github.io/chunkspoke-releases/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-arm64-v8a.apk",
+  "url": "https://raw.githubusercontent.com/Dukekang0124/chunkspoke-releases/main/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-arm64-v8a.apk",
   "urls": [
-    "https://dukekang0124.github.io/chunkspoke-releases/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-arm64-v8a.apk",
-    "https://raw.githubusercontent.com/Dukekang0124/chunkspoke-releases/main/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-arm64-v8a.apk"
+    "https://raw.githubusercontent.com/Dukekang0124/chunkspoke-releases/main/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-arm64-v8a.apk",
+    "https://github.com/Dukekang0124/chunkspoke-releases/raw/main/rc/1.10.7-rc1/ChunkSpoke-1.10.7-rc1-arm64-v8a.apk"
   ],
   "sha256": "754f610bb5d93c08b04593bc566c17d3a21fce302731e68bd5797f830f4bbf70",
   "size": 60936226,
-  "notes": "内部测试版 1.10.7-rc1（非正式发布）：业务代码与 Task #208 最终 APK 一致，仅 versionName/versionCode 升级，用于真实 Android 设备验收。"
+  "notes": "内部测试版 1.10.7-rc1（非正式发布）：业务代码与 Task #208 最终 APK 一致，仅 versionName/versionCode 升级，用于真实 Android 设备验收。未接入正式更新源。",
+  "abi": {
+    "arm64-v8a": {
+      "versionCode": 4107,
+      "file": "ChunkSpoke-1.10.7-rc1-arm64-v8a.apk",
+      "size": 60936226,
+      "sha256": "754f610bb5d93c08b04593bc566c17d3a21fce302731e68bd5797f830f4bbf70"
+    },
+    "armeabi-v7a": {
+      "versionCode": 3107,
+      "file": "ChunkSpoke-1.10.7-rc1-armeabi-v7a.apk",
+      "size": 49244772,
+      "sha256": "c851aa7f1485db393aaaffedebb5208630b5fde9d15f9998e888ba9396349dc3"
+    },
+    "x86_64": {
+      "versionCode": 6107,
+      "file": "ChunkSpoke-1.10.7-rc1-x86_64.apk",
+      "size": 67027831,
+      "sha256": "429c4f7d3b797ce5e8ea3ea1e2d63c290aaf7a80adb241f6ed61795571dbcccd"
+    }
+  },
+  "internalTest": true,
+  "publishedToProdManifest": false
 }
